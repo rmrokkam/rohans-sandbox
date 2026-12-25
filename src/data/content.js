@@ -65,10 +65,23 @@ export const experience = [
 
 export const projects = [
   {
-    title: "Rohan's Sandbox: Full-Stack App",
+    title: "Rohan's Sandbox 2.0",
+    kind: 'Front end · Canvas',
+    description:
+      'The site you are on: a ground-up rebuild of 1.0. The falling-sand toy at the top is a cellular automaton I wrote from scratch on a <canvas>, with no simulation or graphics libraries.',
+    highlights: [
+      'Grid stored in a typed array and rendered as one ImageData blit per frame',
+      'Pointer events with stroke interpolation, so it works with touch too',
+      'Pauses when off-screen and respects prefers-reduced-motion',
+    ],
+    tags: ['React', 'Vite', 'Canvas', 'CSS'],
+    links: [],
+  },
+  {
+    title: "Rohan's Sandbox 1.0",
     kind: 'Full-stack app',
     description:
-      'My first portfolio, built as a working full-stack application. Its centerpiece is a patient management system: a React front end over a Spring Boot REST API with MySQL persistence, with the backend deployed on Railway.',
+      'The first version of this site, built as a working full-stack application. Its centerpiece is a patient management system: a React front end over a Spring Boot REST API with MySQL persistence, with the backend deployed on Railway.',
     highlights: [
       '~15 REST endpoints across the app, including full CRUD for patient records',
       'Relational data models designed up front for a maintainable architecture (UML linked below)',
@@ -92,32 +105,6 @@ export const projects = [
       'Presented to judges and mentors, focusing on real-world healthcare impact',
     ],
     tags: ['OpenAI API', 'JavaScript', 'Python'],
-    links: [],
-  },
-  {
-    title: 'Sudoku Genetic Algorithm',
-    kind: 'AI research',
-    description:
-      'A research paper and Python implementation applying genetic algorithms to Sudoku, using evolutionary search instead of brute force.',
-    highlights: [
-      'Tournament selection, two-point crossover and swap mutation',
-      'Parameters tuned across puzzle difficulties; 0.09 s average solve time',
-      'Outperformed a brute-force baseline on both speed and solution quality',
-    ],
-    tags: ['Python', 'Genetic algorithms', 'Optimization'],
-    links: [{ label: 'Read the paper', href: '/Sudoku_Genetic_Algorithm.pdf' }],
-  },
-  {
-    title: 'This Portfolio',
-    kind: 'Front end · Canvas',
-    description:
-      'The site you are on. The falling-sand toy at the top is a cellular automaton I wrote from scratch on a <canvas>, with no simulation or graphics libraries.',
-    highlights: [
-      'Grid stored in a typed array and rendered as one ImageData blit per frame',
-      'Pointer events with stroke interpolation, so it works with touch too',
-      'Pauses when off-screen and respects prefers-reduced-motion',
-    ],
-    tags: ['React', 'Vite', 'Canvas', 'CSS'],
     links: [],
   },
 ];
