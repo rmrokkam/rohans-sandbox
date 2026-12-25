@@ -1,0 +1,92 @@
+.particles {
+    z-index: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.navbar {
+    position: fixed;
+}
+
+.home-container {
+    z-index: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: fit-content;
+    text-align: center;
+    color: white;
+    margin: 7% 3% 3% 12%;
+    background-color: #3a2f4c7c;
+    border-radius: 15px;
+    padding: 5vh 5vw;
+}
+
+.home-title h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+
+.home-title h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #b0b0b0;
+}
+
+.home-title {
+    width: 85vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-title h1 {
+    font-size: 4rem;
+}
+
+.sandbox {
+    width: 80vw;
+    height: 50vh;
+    display: flex;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    cursor: cell;
+    background-color: #130f19;
+    margin-top: 1vh;
+    position: relative;
+}
+
+.click-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute; /* Position it absolutely within the sandbox */
+    top: 0;
+    left: 0;
+    background-color: #19171a; /* Optional: Add a semi-transparent background */
+}
+
+.click-text {
+    font-size: 3rem;
+    color: white;
+}
+
+.sandbox-logo {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    position: absolute;
+}
+
+.skills-changing{
+    font-size: small
+}

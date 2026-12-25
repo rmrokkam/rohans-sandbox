@@ -1,0 +1,15 @@
+@keyframes blink {
+    50% {
+        visibility: hidden;
+    }
+}
+  
+.cursor-line {
+    display: inline-block;
+    width: 2px; /* Thin vertical line */
+    height: 1.2em; /* Slightly taller than text */
+    background-color: white; /* Cursor color */
+    margin-left: 2px; /* Small space after text */
+    animation: blink 0.8s steps(1) infinite;
+    vertical-align: middle; /* Align with text properly */
+}
